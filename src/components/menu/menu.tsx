@@ -167,7 +167,8 @@ export default function Menu() {
                         </Link>
                     </li>
                 </ul>
-
+                
+                {/*
                 <ul className={`${styles.toplink}`}>
                     <Link href={`/strudelrepl`}>
                         Strudel REPL Lab
@@ -182,13 +183,14 @@ export default function Menu() {
                     ))
                     }
                 </ul>
+                */}
 
 
                 <ul className={`${styles.toplink}`}>
                     <Link href={`/bass`}>Bass TABS </Link>
                                         <hr></hr>
 
-                    
+                    {/*
                     {[...tabs].sort((a, b) =>
                                 a.bpm - b.bpm || a.artist.localeCompare(b.artist, "fr")
                             )
@@ -204,6 +206,7 @@ export default function Menu() {
                                     </Link>
                                 </li>
                             ))}
+                                */}
                     
                 </ul>
 
