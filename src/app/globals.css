@@ -114,6 +114,7 @@ hr {
   border: none;
   border-top: 1px solid var(--text);
   margin-bottom: var(--small-padding); 
+  opacity: .32;
 }
 
 @media (hover: hover) and (pointer: fine) {

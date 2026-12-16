@@ -72,25 +72,6 @@
     background-color: var(--accent) !important;
 }
 
-.radioButton {
-    display: grid;
-    place-items: center;
-    min-width: 32px;
-    height: 32px;
-    padding: 0 var(--small-padding);
-    font-family: var(--ff);
-    font-size: var(--fs);
-    border: 1px solid var(--text);
-    cursor: pointer;
-    color: var(--text);
-    background: var(--background);
-}
-
-.radioButtonSelected {
-    background: var(--text);
-    color: var(--background);
-}
-
 .menuToggle {
     display: none;
     cursor: pointer;

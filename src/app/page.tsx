@@ -14,13 +14,6 @@ export default function HomePage() {
             style={{ objectFit: "contain", objectPosition: "center" }}
           />
       </div>
-      <p>Écoute</p>
-      <p>Oui écoute</p>
-      <p>Malgré le tumulte, la fureur et le chaos</p>
-      <p>Écoute toujours</p>
-      <p>La prose de ton âme</p>
-      <p>Et tout ce que la beauté murmure</p>
-      <p>Aux oreilles du coeur</p>
         {/*<p style={{padding:"32px", textAlign:"center"}}>Une sélection aux petits oignons</p>
         <Playlist tracks={tracks}/>*/}
     </div>

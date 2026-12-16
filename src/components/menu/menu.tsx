@@ -2,12 +2,10 @@
 
 import Link from 'next/link';
 import styles from './menu.module.css';
-import { useRef, useEffect, useState } from "react";
+import { useRef, useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { strudelData } from '@/app/strudelrepl/data';
 import ThemeToggle from '../themetoggle/themetoggle';
-import Playlist from '../playlist/playlist';
-import {tracks} from '@/app/musicData';
 import BurgerIcon from '../burgertoggle/burgertoggle';
 import { tabs } from '@/app/bass/data';
 
@@ -18,8 +16,7 @@ export default function Menu() {
     const navbarRef = useRef<HTMLElement>(null);
     const toggleRef = useRef<HTMLDivElement>(null);
 
-    const keys = Object.keys(tracks)
-    const [selected, setSelected] = useState<string>(keys[0])
+    
 
      useEffect(() => {
             const closeMenu = () => {
@@ -123,32 +120,10 @@ export default function Menu() {
 
 
 
-                <div className={styles.playlist}>
-
-                    <ul className={styles.toplink}>
-                        Radio
-                        <hr />
-                    </ul>
-
-                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--small-padding)' }}>
-                        {keys.map((key) => (
-                        <button
-                             className={`${styles.radioButton} ${key === selected ? styles.radioButtonSelected : ''}`}                            key={key}
-                            type="button"
-                            aria-pressed={key === selected}
-                            onClick={() => setSelected(key)}
-                            >
-                            {key}
-                        </button>
-                        ))}
-                    </div>
-
-                    <Playlist tracks={tracks[selected]} />
-                </div>
                 
                 <ul className={`${styles.toplink}`}>
                     <Link href={`/kiwis`}>
-                    Kiwis 
+                    Drôle d'oiseau 
                     </Link>
                     <hr></hr>
                     <li className={styles.sublink}>
@@ -158,22 +133,24 @@ export default function Menu() {
                     </li>
                     <li className={styles.sublink}>
                         <Link href={`/kiwis/comicstrip`}>
-                            Strips
-                        </Link>
-                    </li>
-                    <li className={styles.sublink}>
-                        <Link href={`/kiwis/posters`}>
-                            Posters
+                            Strip
                         </Link>
                     </li>
                 </ul>
+
+
+                <ul className={styles.toplink}>
+                    <Link href={`/radio`}>Radio</Link>
+                    <hr></hr>
+                </ul>
+
                 
-                {/*
                 <ul className={`${styles.toplink}`}>
                     <Link href={`/strudelrepl`}>
-                        Strudel REPL Lab
+                        Strudel Laboratory
                     </Link>
                     <hr></hr>
+                  {/*
                     {Object.entries(strudelData).map(([url, strudel]) => (
                         <li className={styles.sublink} key={url}>
                                     <Link href={`/strudelrepl/${url}`}>
@@ -181,12 +158,19 @@ export default function Menu() {
                                     </Link>
                                 </li>
                     ))
-                    }
+                    }*/}
                 </ul>
-                */}
-
 
                 <ul className={`${styles.toplink}`}>
+                    <Link href={"/heartbeat"}>
+                        Heartbeat
+                    </Link>
+                    <hr></hr>
+                </ul>
+                
+
+
+               {/*} <ul className={`${styles.toplink}`}>
                     <Link href={`/bass`}>Bass TABS </Link>
                                         <hr></hr>
 
@@ -206,28 +190,19 @@ export default function Menu() {
                                     </Link>
                                 </li>
                             ))}
-                                */}
+                                
                     
-                </ul>
-
-
-                                 <ul className={`${styles.toplink}`}>
-                    <Link href={"/heartbeat"}>
-                        Heartbeat
-                    </Link>
-                                        <hr></hr>
-
-                </ul>
-
+                </ul>*/}
+                
+                {/*
 
                                 <ul className={`${styles.toplink}`}>
-                    {/*<Link href={`/bass`}>*/}
                     <Link href={"/smady/carte"}>
                         [COMING SOON] Saint-Maur a des yeux 
                     </Link>
                                         <hr></hr>
 
-                </ul>
+                </ul>*/}
 
 
                 {/*
