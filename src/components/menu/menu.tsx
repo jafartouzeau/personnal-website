@@ -121,36 +121,48 @@ export default function Menu() {
 
 
                 
-                <ul className={`${styles.toplink}`}>
+                <ul className={styles.toplink}>
                     <Link href={`/kiwis`}>
-                    Drôle d'oiseau 
+                    drôle d'oiseau 
                     </Link>
                     <hr></hr>
                     <li className={styles.sublink}>
                         <Link href={`/kiwis/formatcarre`}>
-                             Carré
+                             carré
                         </Link>
                     </li>
                     <li className={styles.sublink}>
                         <Link href={`/kiwis/comicstrip`}>
-                            Strip
+                            strip
                         </Link>
                     </li>
                 </ul>
 
 
+
+
                 <ul className={styles.toplink}>
-                    <Link href={`/radio`}>Radio</Link>
+                    <Link href={"/heartbeat"}>
+                        heartbeat
+                    </Link>
                     <hr></hr>
                 </ul>
 
-                
-                <ul className={`${styles.toplink}`}>
+                <ul className={styles.toplink}>et plein de choses à venir si j'arrive à vaincre la flemme</ul>
+
+                {/*
+                                <ul className={styles.toplink}>
+                    <Link href={`/radio`}>radio</Link>
+                    <hr></hr>
+                </ul>
+
+
+                <ul className={styles.toplink}>
                     <Link href={`/strudelrepl`}>
                         Strudel Laboratory
                     </Link>
                     <hr></hr>
-                  {/*
+                  
                     {Object.entries(strudelData).map(([url, strudel]) => (
                         <li className={styles.sublink} key={url}>
                                     <Link href={`/strudelrepl/${url}`}>
@@ -158,19 +170,14 @@ export default function Menu() {
                                     </Link>
                                 </li>
                     ))
-                    }*/}
+
                 </ul>
 
-                <ul className={`${styles.toplink}`}>
-                    <Link href={"/heartbeat"}>
-                        Heartbeat
-                    </Link>
-                    <hr></hr>
-                </ul>
+                
                 
 
 
-               {/*} <ul className={`${styles.toplink}`}>
+                <ul className={styles.toplink}>
                     <Link href={`/bass`}>Bass TABS </Link>
                                         <hr></hr>
 
@@ -192,27 +199,24 @@ export default function Menu() {
                             ))}
                                 
                     
-                </ul>*/}
+                </ul>
                 
-                {/*
+                
 
-                                <ul className={`${styles.toplink}`}>
+                <ul className={styles.toplink}>
                     <Link href={"/smady/carte"}>
                         [COMING SOON] Saint-Maur a des yeux 
-                    </Link>
-                                        <hr></hr>
+                    </Link>                                        
+                    <hr></hr>
+                </ul>
 
-                </ul>*/}
-
-
-                {/*
                 </ol>
-                <ol className={`${styles.toplink}`}>
+                <ol className={styles.toplink}>
                     <Link href={`/lbm`}>
                          🌟 La Baguette Magique
                     </Link>
                 </ol>
-                <ol className={`${styles.toplink}`}>
+                <ol className={styles.toplink}>
                     <Link href={`/smady`}>
                          🧿 Saint-Maur a des yeux
                     </Link>

@@ -7,5 +7,5 @@ export default function Footer(){
             fontSize: "9px",
             textAlign: "center",
             margin: "0 1px 5px 0"
-        }}>©2026 Jafar Touzeau</footer>)
+        }}>©2026jafartouzeau</footer>)
 }

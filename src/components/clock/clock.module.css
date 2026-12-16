@@ -1,9 +1,10 @@
 .clock {
   position: relative;
-  width: min(90%, 400px);
-  height: min(90%, 400px);
+  width: min(77%, 200px);
+  height: min(77%, 200px);
   margin: 0;
   transition: 0.2s ease;
+  padding: 13px;
 }
 
 .clock:hover {

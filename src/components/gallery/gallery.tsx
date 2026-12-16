@@ -152,10 +152,10 @@ function Artwork({ imageSrc, imageAlt, imageRatio, imageTitle }: ArtworkType) {
         style={{
           position: "relative",
           aspectRatio: `${imageRatio}`,
-          display: "flex",
-          flex: "1 1 300px",
+          width: "100%",
           cursor: "pointer",
         }}
+
       >
         <Image
           alt={imageAlt}
@@ -195,7 +195,7 @@ function Artwork({ imageSrc, imageAlt, imageRatio, imageTitle }: ArtworkType) {
             alignItems: "center",
             justifyContent: "center",
             padding: "2rem",
-            backgroundColor: "rgba(255, 255, 255, 0.34)",
+            backgroundColor: "rgba(65, 65, 65, 0.32)",
             backdropFilter: "blur(8px)",
             WebkitBackdropFilter: "blur(8px)",
             cursor: "pointer",
@@ -215,6 +215,8 @@ function Artwork({ imageSrc, imageAlt, imageRatio, imageTitle }: ArtworkType) {
               cursor: "default",
               overflow: hasMany ? "hidden" : "visible",
               touchAction: hasMany ? "pan-y" : "auto",
+             // border: "solid 1px black",
+              boxShadow: "0 1px 2px 0 rgb(0 0 0 .3)"
             }}
           >
             {/* Piste horizontale : une "case" par image */}
@@ -274,24 +276,22 @@ function Artwork({ imageSrc, imageAlt, imageRatio, imageTitle }: ArtworkType) {
 
 export default function Gallery({ artworks }: { artworks: ArtworkType[] }) {
   return (
-    <>
-      <div
-        style={{
-          display: "flex",
-          flexDirection: "row",
-          flexWrap: "wrap",
-          width: "100%",
-          gap: "13px",
-          padding: "13px",
-        }}
-      >
-        {artworks.map((artwork) => (
-          <Artwork
-            key={Array.isArray(artwork.imageSrc) ? artwork.imageSrc[0] : artwork.imageSrc}
-            {...artwork}
-          />
-        ))}
-      </div>
-    </>
+    <div
+      style={{
+        display: "grid",
+        gridTemplateColumns: "repeat(auto-fill, minmax(min(300px, 100%), 1fr))",
+        alignItems: "start",
+        width: "100%",
+        gap: "13px",
+        padding: "13px",
+      }}
+    >
+      {artworks.map((artwork) => (
+        <Artwork
+          key={Array.isArray(artwork.imageSrc) ? artwork.imageSrc[0] : artwork.imageSrc}
+          {...artwork}
+        />
+      ))}
+    </div>
   );
 }

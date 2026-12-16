@@ -3,16 +3,16 @@ import Heartbeat from "@/components/heartbeat/heartbeat";
 export default function HeartbeatPage() {
     return   (<>
     
-        <p>Écoute</p>
-      <p>Oui écoute</p>
-      <p>Malgré le tumulte, la fureur et le chaos</p>
-      <p>Écoute toujours</p>
-      <p>La prose de ton âme</p>
-      <p>Et tout ce que la beauté murmure</p>
-      <p>Aux oreilles du coeur</p>
+        <p>écoute</p>
+      <p>oui écoute</p>
+      <p>malgré le tumulte, la fureur et le chaos</p>
+      <p>écoute toujours</p>
+      <p>la prose de ton âme</p>
+      <p>et tout ce que la beauté murmure</p>
+      <p>aux oreilles du coeur</p>
     
     
     
     
-    <div style={{height:"90%", display:"flex", flexDirection:"column-reverse"}}><Heartbeat dayWidth={4} /></div></>)
+    <div style={{height:"75%", display:"flex", flexDirection:"column-reverse"}}><Heartbeat dayWidth={4} /></div></>)
 }
