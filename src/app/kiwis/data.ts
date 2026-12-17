@@ -36,6 +36,21 @@ export const kiwisData: Record<string, ArtworkType[]> = {
         }
     ],
     "formatcarre": [
+        
+        {
+            imageTitle: "Ne pas lire",
+            imageSrc:"/static/kiwis/nepaslire.jpg",
+            imageAlt: "Ne pas lire",
+            imageRatio: 1
+        },
+
+        {
+            imageTitle: "Vilains",
+            imageSrc:"/static/kiwis/vilains.jpg",
+            imageAlt: "Bande de vilains",
+            imageRatio: 1
+        },
+
         {
             imageTitle: "Point commun",
             imageSrc:"/static/kiwis/pointcommun.jpg",

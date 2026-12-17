@@ -17,7 +17,7 @@ export default function Kiwis() {
         <p>depuis ce jour,</p>
         <p>rien ne va bien, tout va mal.</p>
     </div>
-    <div style={{display:"flex", justifyContent:"center", alignItems:"center"}}>
+    <div style={{display:"flex", justifyContent:"center", alignItems:"center", marginTop:"32px"}}>
       <Clock/>
     </div>
     </>
