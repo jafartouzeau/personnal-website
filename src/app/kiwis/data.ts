@@ -37,6 +37,12 @@ export const kiwisData: Record<string, ArtworkType[]> = {
     ],
     "formatcarre": [
         {
+            imageTitle: "Point commun",
+            imageSrc:"/static/kiwis/pointcommun.jpg",
+            imageAlt: "Point commun",
+            imageRatio: 1
+        },
+        {
             imageTitle: "Troublant",
             imageSrc:"/static/kiwis/troublant.jpg",
             imageAlt: "Troublant",
@@ -314,6 +320,13 @@ export const kiwisData: Record<string, ArtworkType[]> = {
         }
     ],
     "comicstrip": [
+        {
+            imageTitle: "La légende raconte",
+            imageSrc:["/static/kiwis/legende1.jpg", "/static/kiwis/legende2.jpg"
+            ],
+            imageAlt: "La légende raconte",
+            imageRatio: 1
+        },
         {
             imageTitle: "Le perdant de l'évolution",
             imageSrc:["/static/kiwis/perdant1.jpg", "/static/kiwis/perdant2.jpg", "/static/kiwis/perdant3.jpg"
