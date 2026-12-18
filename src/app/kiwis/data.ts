@@ -36,6 +36,12 @@ export const kiwisData: Record<string, ArtworkType[]> = {
         }
     ],
     "formatcarre": [
+        {
+            imageTitle: "Paroles du bout du bec",
+            imageSrc:"/static/kiwis/boutdubec.jpg",
+            imageAlt: "Paroles du bout du bec",
+            imageRatio: 1
+        },
         
         {
             imageTitle: "Ne pas lire",
